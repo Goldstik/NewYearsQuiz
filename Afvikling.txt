@@ -1,0 +1,20 @@
+DEN STORE EMOJI NYTÅRSQUIZ 2026 / 2027
+
+Pak hele zip-filen ud. Lad Start quiz.html og mappen medier ligge ved siden af hinanden.
+Åbn Start quiz.html i Chrome, og vælg Start i fuldskærm. Quizzen kører offline.
+
+Frem       Højrepil, mellemrum, Page Down, Enter eller venstreklik
+Tilbage    Venstrepil, Page Up eller højreklik
+F          Slå fuldskærm til eller fra
+P          Sæt klippet på pause eller fortsæt
+R          Start klippet forfra
+1, 2, B, 3, 4    Gå til en runde
+Home       Forside
+End        Nytårshilsen
+
+Holdenes signaturlyde bruges i de fire almindelige runder.
+I bonusrunden skriver holdene deres bud ned og viser dem samtidig.
+31 rebusser og 7 bonusspørgsmål giver højst 38 point. Før pointene på papir.
+
+Efter svaret på 4.4 starter næste klik klatrevideoen.
+Efter svaret på 4.7 starter næste klik ulvevideoen (6,6 sekunder uden lyd).
